@@ -1,0 +1,73 @@
+/* Main application */
+.stApp {
+    font-family: Arial, sans-serif;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Financial metric cards */
+[data-testid="stMetric"] {
+    background-color: #151E2E;
+    border: 1px solid #334155;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    font-weight: 700;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    border-right: 1px solid #334155;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+/* Sidebar background */
+[data-testid="stSidebar"] {
+    background-color: #151E2E;
+    border-right: 1px solid #334155;
+}
+
+/* Sidebar content spacing */
+[data-testid="stSidebarContent"] {
+    padding-top: 15px;
+}
+
+/* Sidebar heading */
+[data-testid="stSidebar"] h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #10B981;
+    letter-spacing: 0.5px;
+}
+
+/* Sidebar divider */
+[data-testid="stSidebar"] hr {
+    border-color: #334155;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
